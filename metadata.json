@@ -1,0 +1,6 @@
+{
+  "name": "ApotekCloud",
+  "description": "Implementasi Cloud Computing pada Sistem Informasi Manajemen Inventaris dan Stok Barang Apotek Berbasis Web.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
